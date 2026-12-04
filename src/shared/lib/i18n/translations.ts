@@ -357,7 +357,7 @@ export const translations: Record<Language, Translations> = {
     },
     hero: {
       badge: "Розробка сайтів та онлайн‑платформ",
-      title: "Розробка сайтів для людей,",
+      title: "Розробка сайтів,",
       titleHighlight: "інтернет-магазинів, лендінгів та платформ",
       metaTitle: "Створення сайтів під ключ від $100 — веб-студія webzona",
       metaDescription:
